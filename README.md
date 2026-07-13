@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Saikiran</h1>
-<h3 align="center">Production Support Engineer (L2/L3) | Fintech & Payments | SRE-in-progress</h3>
+<h3 align="center">Production Support Engineer (L2/L3) | Fintech & Payments | SRE | DevOps</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E86C1&center=true&vCenter=true&width=600&lines=Keeping+payment+systems+up+and+running;PayZapp+%7C+UPI+%7C+Incident+Management;Kubernetes+%2B+Observability+%2B+SQL;Learning+SRE%2C+one+incident+at+a+time" alt="Typing SVG" />
